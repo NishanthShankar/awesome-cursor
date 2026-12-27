@@ -30,7 +30,7 @@ bower install awesome-cursor --save
 ### Node
 
 ```javascript
-require('aweomse-cursor')
+require('awesome-cursor')
 import 'awesome-cursor'
 ```
 
